@@ -1,0 +1,143 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SiteHeader from '../../components/SiteHeader.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+---
+<Layout title="Kontakt & Bewerbung – Pflegejobs Schweiz" description="Bewirb dich jetzt kostenlos bei SwissMedicare – per Formular, E-Mail oder WhatsApp.">
+  <SiteHeader />
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Wir freuen uns auf dich</span>
+        <h1>Kontakt & Bewerbung</h1>
+        <p>Schicke uns deinen Lebenslauf – kostenlos und unverbindlich. Wir melden uns innert 24 Stunden.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+
+        <div class="form-wrap">
+          <h2>Bewerbung einreichen</h2>
+          <form action="https://formspree.io/f/maejwlyz" method="POST" enctype="multipart/form-data" class="contact-form">
+            <div class="field-row">
+              <div class="field">
+                <label for="vorname">Vorname *</label>
+                <input type="text" id="vorname" name="vorname" required placeholder="Max" />
+              </div>
+              <div class="field">
+                <label for="nachname">Nachname *</label>
+                <input type="text" id="nachname" name="nachname" required placeholder="Mustermann" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="email">E-Mail-Adresse *</label>
+              <input type="email" id="email" name="email" required placeholder="max@beispiel.de" />
+            </div>
+            <div class="field">
+              <label for="telefon">Telefon / WhatsApp</label>
+              <input type="tel" id="telefon" name="telefon" placeholder="+49 123 456 789" />
+            </div>
+            <div class="field">
+              <label for="berufsgruppe">Berufsgruppe *</label>
+              <select id="berufsgruppe" name="berufsgruppe" required>
+                <option value="">Bitte wählen …</option>
+                <option>Allgemeine Pflege (HF/FH)</option>
+                <option>Intensivpflege</option>
+                <option>Anästhesiepflege</option>
+                <option>Notfallpflege</option>
+                <option>OTA – Operationstechnische Assistenz</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="nachricht">Nachricht (optional)</label>
+              <textarea id="nachricht" name="nachricht" rows="4" placeholder="Fragen, Wünsche oder Anmerkungen …"></textarea>
+            </div>
+            <div class="field">
+              <label for="lebenslauf">Lebenslauf (PDF/Word)</label>
+              <input type="file" id="lebenslauf" name="lebenslauf" accept=".pdf,.doc,.docx" />
+              <span class="field-hint">Optional, max. 10 MB</span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">Bewerbung absenden</button>
+          </form>
+        </div>
+
+        <aside class="contact-aside">
+          <div class="aside-card">
+            <h3>Direktkontakt</h3>
+            <div class="contact-item">
+              <span class="contact-icon">✉</span>
+              <div>
+                <span>E-Mail</span>
+                <a href="mailto:info@swissmedicare.ch">info@swissmedicare.ch</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <div>
+                <span>Telefon / WhatsApp</span>
+                <a href="tel:+41794205192">+41 79 420 51 92</a>
+              </div>
+            </div>
+          </div>
+          <div class="aside-card aside-promise">
+            <h3>Unser Versprechen</h3>
+            <ul class="check-list">
+              <li>Kostenlos für Bewerbende</li>
+              <li>Antwort innert 24 Stunden</li>
+              <li>Persönliche Beratung</li>
+              <li>Diskrete Behandlung deiner Daten</li>
+            </ul>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+  </main>
+  <SiteFooter />
+</Layout>
+
+<style>
+  .page-hero { background: linear-gradient(135deg, #1d4e8f 0%, #163a6e 100%); padding: 64px 0; color: #fff; }
+  .page-hero h1 { color: #fff; margin-bottom: 14px; }
+  .page-hero p { color: rgba(255,255,255,0.8); font-size: 18px; max-width: 560px; margin: 0; }
+
+  .contact-grid { display: grid; grid-template-columns: 1fr 300px; gap: 60px; align-items: start; }
+  .form-wrap h2 { margin-bottom: 28px; }
+
+  .contact-form { display: flex; flex-direction: column; gap: 20px; }
+  .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field label { font-size: 14px; font-weight: 600; color: #333; }
+  .field input, .field select, .field textarea {
+    border: 1.5px solid #d8dde3;
+    border-radius: 6px;
+    padding: 11px 14px;
+    font-size: 15px;
+    font-family: inherit;
+    color: #222;
+    background: #fff;
+    transition: border-color 0.15s;
+    outline: none;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus { border-color: #1d4e8f; }
+  .field input[type="file"] { padding: 8px 12px; }
+  .field-hint { font-size: 12px; color: #999; }
+  .field textarea { resize: vertical; }
+  .btn-submit { width: 100%; padding: 15px; font-size: 16px; }
+
+  .aside-card { background: #f7f8fa; border-radius: 8px; padding: 24px; margin-bottom: 20px; }
+  .aside-card h3 { color: #1d4e8f; margin-bottom: 16px; }
+  .contact-item { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; }
+  .contact-icon { font-size: 18px; flex-shrink: 0; margin-top: 2px; }
+  .contact-item > div { display: flex; flex-direction: column; gap: 2px; }
+  .contact-item span { font-size: 12px; color: #888; text-transform: uppercase; letter-spacing: 0.05em; }
+  .contact-item a { font-weight: 600; color: #1d4e8f; text-decoration: none; font-size: 15px; }
+  .aside-promise { border: 1.5px solid #e0e5eb; background: #fff; }
+
+  @media (max-width: 768px) {
+    .contact-grid { grid-template-columns: 1fr; }
+    .contact-aside { order: -1; }
+    .field-row { grid-template-columns: 1fr; }
+  }
+</style>

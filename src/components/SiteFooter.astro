@@ -1,0 +1,63 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="footer-wordmark">Pflege<strong>Jobs</strong>Schweiz</span>
+        <p>Ein Service von SwissMedicare – spezialisierte Vermittlung von Pflegefachpersonal in der Schweiz seit 2015.</p>
+        <p>
+          <a href="mailto:info@swissmedicare.ch">info@swissmedicare.ch</a><br />
+          <a href="tel:+41794205192">+41 79 420 51 92</a>
+        </p>
+      </div>
+      <div class="footer-col">
+        <strong>Navigation</strong>
+        <a href="/berufsgruppen/">Berufsgruppen</a>
+        <a href="/srk-anerkennung/">SRK-Anerkennung</a>
+        <a href="/arbeiten-und-leben/">Arbeiten & Leben</a>
+        <a href="/ueber-uns/">Über uns</a>
+        <a href="/kontakt/">Kontakt & Bewerbung</a>
+      </div>
+      <div class="footer-col">
+        <strong>Rechtliches</strong>
+        <a href="/impressum/">Impressum</a>
+        <a href="/datenschutz/">Datenschutz</a>
+        <a href="https://www.swissmedicare.ch">swissmedicare.ch</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© {year} SwissMedicare · Zürich, Schweiz</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer { background: #111827; padding: 56px 0 28px; color: #9ca3af; }
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 48px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  .footer-wordmark { display: block; font-size: 20px; font-weight: 300; color: #f9fafb; margin-bottom: 14px; }
+  .footer-wordmark strong { font-weight: 800; color: #cc2222; }
+  .footer-brand p { font-size: 14px; color: #9ca3af; margin: 0 0 8px; line-height: 1.6; }
+  .footer-brand a { color: #d1d5db; text-decoration: none; font-size: 14px; }
+  .footer-brand a:hover { color: #fff; }
+  .footer-col strong { display: block; color: #f9fafb; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 14px; }
+  .footer-col a { display: block; color: #9ca3af; text-decoration: none; font-size: 14px; margin-bottom: 8px; }
+  .footer-col a:hover { color: #fff; }
+  .footer-bottom { padding-top: 24px; text-align: center; }
+  .footer-bottom p { font-size: 13px; margin: 0; color: #6b7280; }
+  @media (max-width: 768px) {
+    .footer-top { grid-template-columns: 1fr 1fr; }
+    .footer-brand { grid-column: 1 / -1; }
+  }
+  @media (max-width: 480px) {
+    .footer-top { grid-template-columns: 1fr; }
+  }
+</style>

@@ -1,0 +1,122 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SiteHeader from '../../components/SiteHeader.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+---
+<Layout title="SRK-Anerkennung – Pflegejobs Schweiz" description="Alles zur Anerkennung deines Pflegediploms durch das Schweizerische Rote Kreuz (SRK) – Voraussetzungen, Ablauf und Kosten.">
+  <SiteHeader />
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Diplomanerkennung</span>
+        <h1>SRK-Anerkennung</h1>
+        <p>Das Schweizerische Rote Kreuz (SRK) ist die zuständige Stelle für die Anerkennung ausländischer Pflegediplome. Wir begleiten dich durch den gesamten Prozess.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container content-grid">
+        <div class="content-main">
+          <h2>Was ist die SRK-Anerkennung?</h2>
+          <p>Um in der Schweiz als Pflegefachperson zu arbeiten, muss dein ausländisches Diplom offiziell anerkannt werden. Das SRK prüft, ob deine Ausbildung den Schweizer Standards entspricht.</p>
+          <p>Je nach Herkunftsland und Ausbildung ist der Prozess unterschiedlich. Für EU/EFTA-Staatsangehörige gilt die gegenseitige Anerkennung, was den Prozess erleichtert.</p>
+
+          <h2>Voraussetzungen</h2>
+          <ul class="check-list">
+            <li>Abgeschlossene Ausbildung als Pflegefachperson (mind. 3 Jahre)</li>
+            <li>Offiziell beglaubigte Diplomkopien</li>
+            <li>Nachweis der Berufserfahrung</li>
+            <li>Deutschkenntnisse mindestens B2 (empfohlen C1)</li>
+            <li>Lichtbildausweis und aktueller Lebenslauf</li>
+          </ul>
+
+          <h2>Ablauf in 5 Schritten</h2>
+          <div class="process-steps">
+            <div class="process-step">
+              <span class="step-badge">1</span>
+              <div>
+                <strong>Unterlagen zusammenstellen</strong>
+                <p>Diplom, Ausbildungsnachweis, Berufserfahrung – wir sagen dir genau, was benötigt wird.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <span class="step-badge">2</span>
+              <div>
+                <strong>Beglaubigungen einholen</strong>
+                <p>Alle Dokumente müssen amtlich beglaubigt und ggf. übersetzt werden.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <span class="step-badge">3</span>
+              <div>
+                <strong>Antrag beim SRK einreichen</strong>
+                <p>Wir begleiten dich bei der korrekten Einreichung des Anerkennungsantrags.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <span class="step-badge">4</span>
+              <div>
+                <strong>Prüfung durch das SRK</strong>
+                <p>Das SRK prüft deine Unterlagen. Die Bearbeitungszeit beträgt 2–6 Monate.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <span class="step-badge">5</span>
+              <div>
+                <strong>Anerkennungsentscheid</strong>
+                <p>Du erhältst die Anerkennung – und kannst in der Schweiz als Pflegefachperson arbeiten.</p>
+              </div>
+            </div>
+          </div>
+
+          <h2>Kosten</h2>
+          <p>Die SRK-Anerkennungsgebühr beträgt derzeit ca. CHF 400–800, je nach Komplexität des Falls. Hinzu kommen Kosten für Beglaubigungen und allfällige Übersetzungen.</p>
+          <p>Wichtig: Die Vermittlung durch SwissMedicare ist für dich <strong>komplett kostenlos</strong>. Wir werden vom aufnehmenden Spital vergütet.</p>
+        </div>
+
+        <aside class="content-aside">
+          <div class="aside-card">
+            <h3>Wir helfen dir</h3>
+            <p>SwissMedicare begleitet dich vom ersten Schritt bis zur fertigen Anerkennung – persönlich und kostenlos.</p>
+            <a href="/kontakt/" class="btn btn-primary">Kontakt aufnehmen</a>
+          </div>
+          <div class="aside-card aside-info">
+            <h3>Typische Dauer</h3>
+            <ul class="check-list">
+              <li>EU/EFTA: 2–4 Monate</li>
+              <li>Drittstaaten: 4–8 Monate</li>
+              <li>Mit Ausgleichsmassnahme: +3–6 Monate</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <SiteFooter />
+</Layout>
+
+<style>
+  .page-hero { background: linear-gradient(135deg, #1d4e8f 0%, #163a6e 100%); padding: 64px 0; color: #fff; }
+  .page-hero h1 { color: #fff; margin-bottom: 14px; }
+  .page-hero p { color: rgba(255,255,255,0.8); font-size: 18px; max-width: 600px; margin: 0; }
+
+  .content-grid { display: grid; grid-template-columns: 1fr 280px; gap: 60px; align-items: start; }
+  .content-main h2 { margin-top: 40px; }
+  .content-main h2:first-child { margin-top: 0; }
+
+  .process-steps { display: flex; flex-direction: column; gap: 20px; margin: 20px 0 32px; }
+  .process-step { display: flex; gap: 16px; align-items: flex-start; }
+  .step-badge { flex-shrink: 0; width: 32px; height: 32px; background: #cc2222; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; }
+  .process-step strong { display: block; color: #1d4e8f; margin-bottom: 4px; }
+  .process-step p { font-size: 14px; color: #555; margin: 0; }
+
+  .aside-card { background: #f7f8fa; border-radius: 8px; padding: 24px; margin-bottom: 20px; }
+  .aside-card h3 { color: #1d4e8f; margin-bottom: 10px; }
+  .aside-card p { font-size: 14px; color: #555; margin-bottom: 16px; }
+  .aside-info { border: 1.5px solid #e0e5eb; background: #fff; }
+
+  @media (max-width: 768px) {
+    .content-grid { grid-template-columns: 1fr; }
+    .content-aside { order: -1; }
+  }
+</style>

@@ -1,0 +1,102 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SiteHeader from '../../components/SiteHeader.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+---
+<Layout title="Über uns – SwissMedicare – Pflegejobs Schweiz" description="SwissMedicare vermittelt seit 2015 Pflegefachpersonal aus dem Ausland in Schweizer Spitäler und Kliniken.">
+  <SiteHeader />
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Wer wir sind</span>
+        <h1>Über SwissMedicare</h1>
+        <p>Seit 2015 verbinden wir qualifizierte Pflegefachpersonen aus dem Ausland mit Schweizer Spitälern – persönlich, zuverlässig und kostenlos für Bewerbende.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container content-grid">
+        <div class="content-main">
+          <h2>Unsere Mission</h2>
+          <p>Der Fachkräftemangel in der Schweizer Pflege ist real. Gleichzeitig wünschen sich viele Pflegefachpersonen aus Deutschland, Österreich und anderen Ländern bessere Bedingungen und ein höheres Gehalt.</p>
+          <p>SwissMedicare bringt beide Seiten zusammen – professionell, schnell und mit persönlicher Begleitung auf beiden Seiten.</p>
+
+          <h2>Was wir bieten</h2>
+          <ul class="check-list">
+            <li>Kostenlose Stellenvermittlung für Pflegefachpersonen</li>
+            <li>Persönliche Beratung und Begleitung durch den gesamten Prozess</li>
+            <li>Unterstützung bei der SRK-Anerkennung deines Diploms</li>
+            <li>Hilfe bei Visum, Wohnung und Eingewöhnung</li>
+            <li>Direkter Kontakt zu geprüften Schweizer Arbeitgebern</li>
+            <li>Nachbetreuung nach Stellenantritt</li>
+          </ul>
+
+          <h2>Warum wir kostenlos sind</h2>
+          <p>Wir werden von den Schweizer Spitälern und Kliniken bezahlt, die auf der Suche nach qualifiziertem Personal sind. Für dich entstehen <strong>keine Kosten</strong> – weder für die Vermittlung noch für die Beratung.</p>
+
+          <h2>Zahlen und Fakten</h2>
+          <div class="facts-grid">
+            <div class="fact">
+              <span class="fact-num">2015</span>
+              <span>Gründungsjahr</span>
+            </div>
+            <div class="fact">
+              <span class="fact-num">500+</span>
+              <span>Erfolgreiche Vermittlungen</span>
+            </div>
+            <div class="fact">
+              <span class="fact-num">50+</span>
+              <span>Partner-Spitäler</span>
+            </div>
+            <div class="fact">
+              <span class="fact-num">15+</span>
+              <span>Herkunftsländer</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="content-aside">
+          <div class="aside-card">
+            <h3>Jetzt bewerben</h3>
+            <p>Schicke uns deinen Lebenslauf – kostenlos und unverbindlich. Wir melden uns innert 24 Stunden.</p>
+            <a href="/kontakt/" class="btn btn-primary">Bewerbung einreichen</a>
+          </div>
+          <div class="aside-card aside-contact">
+            <h3>Direktkontakt</h3>
+            <p><a href="mailto:info@swissmedicare.ch">info@swissmedicare.ch</a></p>
+            <p><a href="tel:+41794205192">+41 79 420 51 92</a></p>
+            <p style="font-size:13px; color:#888; margin:0">Auch per WhatsApp erreichbar</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <SiteFooter />
+</Layout>
+
+<style>
+  .page-hero { background: linear-gradient(135deg, #1d4e8f 0%, #163a6e 100%); padding: 64px 0; color: #fff; }
+  .page-hero h1 { color: #fff; margin-bottom: 14px; }
+  .page-hero p { color: rgba(255,255,255,0.8); font-size: 18px; max-width: 600px; margin: 0; }
+
+  .content-grid { display: grid; grid-template-columns: 1fr 280px; gap: 60px; align-items: start; }
+  .content-main h2 { margin-top: 40px; }
+  .content-main h2:first-child { margin-top: 0; }
+
+  .facts-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 20px; }
+  .fact { background: #f7f8fa; border-radius: 8px; padding: 20px; text-align: center; }
+  .fact-num { display: block; font-size: 28px; font-weight: 800; color: #cc2222; margin-bottom: 6px; }
+  .fact span:last-child { font-size: 13px; color: #666; }
+
+  .aside-card { background: #f7f8fa; border-radius: 8px; padding: 24px; margin-bottom: 20px; }
+  .aside-card h3 { color: #1d4e8f; margin-bottom: 10px; }
+  .aside-card p { font-size: 14px; color: #555; margin-bottom: 16px; }
+  .aside-contact p { margin-bottom: 6px; }
+  .aside-contact a { color: #1d4e8f; font-weight: 600; font-size: 15px; text-decoration: none; }
+
+  @media (max-width: 768px) {
+    .content-grid { grid-template-columns: 1fr; }
+    .content-aside { order: -1; }
+    .facts-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>

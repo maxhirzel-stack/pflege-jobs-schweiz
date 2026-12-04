@@ -1,0 +1,134 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SiteHeader from '../../components/SiteHeader.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+---
+<Layout title="Arbeiten und Leben in der Schweiz – Pflegejobs Schweiz" description="Gehalt, Arbeitsbedingungen, Lebenshaltungskosten und Alltag als Pflegefachperson in der Schweiz.">
+  <SiteHeader />
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Dein neues Leben</span>
+        <h1>Arbeiten und Leben in der Schweiz</h1>
+        <p>Was erwartet dich wirklich? Wir geben dir einen ehrlichen Überblick über Gehalt, Alltag und Lebensqualität.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="topic-grid">
+
+          <div class="topic">
+            <h2>Gehalt und Lohn</h2>
+            <p>Das Gehalt in der Schweizer Pflege ist deutlich höher als in Deutschland, Österreich oder anderen europäischen Ländern. Es richtet sich nach Ausbildung, Erfahrung, Region und Spital.</p>
+            <div class="salary-table">
+              <div class="salary-row header-row">
+                <span>Berufsgruppe</span>
+                <span>Lohn brutto/Monat</span>
+              </div>
+              <div class="salary-row">
+                <span>Allgemeine Pflege HF</span>
+                <span>CHF 6'500 – 8'000</span>
+              </div>
+              <div class="salary-row">
+                <span>Intensivpflege</span>
+                <span>CHF 7'500 – 9'500</span>
+              </div>
+              <div class="salary-row">
+                <span>Anästhesiepflege</span>
+                <span>CHF 8'000 – 10'500</span>
+              </div>
+              <div class="salary-row">
+                <span>OTA</span>
+                <span>CHF 7'000 – 9'000</span>
+              </div>
+            </div>
+            <p class="note">Nacht-, Wochenend- und Feiertagszuschläge sind zusätzlich. Sozialabzüge (AHV, Pensionskasse etc.) betragen ca. 15 %.</p>
+          </div>
+
+          <div class="topic">
+            <h2>Arbeitsbedingungen</h2>
+            <ul class="check-list">
+              <li>42 Stunden Wochenarbeitszeit</li>
+              <li>5 bis 6 Wochen bezahlter Urlaub</li>
+              <li>13. Monatslohn üblich</li>
+              <li>Zulagen für Nacht, Wochenende und Feiertage</li>
+              <li>Betriebliche Altersvorsorge (Pensionskasse)</li>
+              <li>Regelmässige Fort- und Weiterbildungen</li>
+            </ul>
+          </div>
+
+          <div class="topic">
+            <h2>Lebenshaltungskosten</h2>
+            <p>Die Lebenshaltungskosten in der Schweiz sind höher als in Deutschland – aber dank des deutlich höheren Lohns bleibt am Monatsende mehr übrig.</p>
+            <div class="cost-list">
+              <div class="cost-item">
+                <span>Miete 1-Zi.-Wohnung (Stadt)</span>
+                <span>CHF 1'400 – 2'000</span>
+              </div>
+              <div class="cost-item">
+                <span>Krankenkasse (Grundversicherung)</span>
+                <span>CHF 300 – 500 / Mt.</span>
+              </div>
+              <div class="cost-item">
+                <span>Lebensmittel (Einzelperson)</span>
+                <span>CHF 400 – 600 / Mt.</span>
+              </div>
+              <div class="cost-item">
+                <span>ÖV (Jahresabo)</span>
+                <span>CHF 500 – 1'000</span>
+              </div>
+            </div>
+            <p class="note">Viele Spitäler bieten vergünstigte Personalwohnungen an – das reduziert die Kosten erheblich.</p>
+          </div>
+
+          <div class="topic">
+            <h2>Sprache und Integration</h2>
+            <p>In der Deutschschweiz wird Schweizerdeutsch gesprochen – der Alltag läuft aber auf Hochdeutsch. Für die Stelle benötigst du mindestens <strong>Deutschkenntnisse B2</strong>, empfohlen wird C1.</p>
+            <p>Viele Pflegefachpersonen berichten, dass sie sich schnell eingelebt haben. Die Schweizer sind zurückhaltend, aber offen. Internationale Kolleginnen und Kollegen im Pflegeteam sind die Regel, nicht die Ausnahme.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container cta-inner">
+        <h2>Hast du weitere Fragen?</h2>
+        <p>Wir beantworten sie gerne persönlich – per E-Mail, Telefon oder WhatsApp.</p>
+        <a href="/kontakt/" class="btn btn-primary">Frage stellen</a>
+      </div>
+    </section>
+  </main>
+  <SiteFooter />
+</Layout>
+
+<style>
+  .page-hero { background: linear-gradient(135deg, #1d4e8f 0%, #163a6e 100%); padding: 64px 0; color: #fff; }
+  .page-hero h1 { color: #fff; margin-bottom: 14px; }
+  .page-hero p { color: rgba(255,255,255,0.8); font-size: 18px; max-width: 580px; margin: 0; }
+
+  .topic-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 60px; }
+  .topic h2 { margin-bottom: 16px; }
+
+  .salary-table { border: 1px solid #e0e5eb; border-radius: 8px; overflow: hidden; margin: 16px 0; }
+  .salary-row { display: grid; grid-template-columns: 1fr 1fr; padding: 12px 16px; border-bottom: 1px solid #e8ecf0; font-size: 14px; }
+  .salary-row:last-child { border-bottom: none; }
+  .header-row { background: #1d4e8f; color: #fff; font-weight: 700; font-size: 13px; }
+  .salary-row span:last-child { font-weight: 600; color: #1d4e8f; }
+  .header-row span:last-child { color: #fff; }
+
+  .cost-list { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+  .cost-item { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #f0f0f0; font-size: 14px; }
+  .cost-item span:last-child { font-weight: 600; color: #333; }
+
+  .note { font-size: 13px; color: #777; font-style: italic; margin-top: 8px; }
+
+  .cta-inner { text-align: center; max-width: 540px; margin: 0 auto; }
+  .cta-inner h2 { margin-bottom: 12px; }
+  .cta-inner p { margin-bottom: 24px; }
+
+  @media (max-width: 768px) {
+    .topic-grid { grid-template-columns: 1fr; }
+  }
+</style>

@@ -19,7 +19,7 @@ import SiteFooter from '../../components/SiteFooter.astro';
 
         <div class="form-wrap">
           <h2>Bewerbung einreichen</h2>
-          <form action="https://formspree.io/f/maejwlyz" method="POST" enctype="multipart/form-data" class="contact-form">
+          <form action="https://formspree.io/f/maejwlyz" method="POST" class="contact-form">
             <div class="field-row">
               <div class="field">
                 <label for="vorname">Vorname *</label>
@@ -52,11 +52,7 @@ import SiteFooter from '../../components/SiteFooter.astro';
               <label for="nachricht">Nachricht (optional)</label>
               <textarea id="nachricht" name="nachricht" rows="4" placeholder="Fragen, Wünsche oder Anmerkungen …"></textarea>
             </div>
-            <div class="field">
-              <label for="lebenslauf">Lebenslauf (PDF/Word)</label>
-              <input type="file" id="lebenslauf" name="lebenslauf" accept=".pdf,.doc,.docx" />
-              <span class="field-hint">Optional, max. 10 MB</span>
-            </div>
+            <p class="cv-hint">Lebenslauf bitte per E-Mail an <a href="mailto:info@pflege-jobs-schweiz.ch">info@pflege-jobs-schweiz.ch</a> schicken.</p>
             <button type="submit" class="btn btn-primary btn-submit">Bewerbung absenden</button>
           </form>
         </div>
@@ -122,6 +118,8 @@ import SiteFooter from '../../components/SiteFooter.astro';
   .field input:focus, .field select:focus, .field textarea:focus { border-color: #1d4e8f; }
   .field input[type="file"] { padding: 8px 12px; }
   .field-hint { font-size: 12px; color: #999; }
+  .cv-hint { font-size: 13px; color: #555; margin: 0; }
+  .cv-hint a { color: #1d4e8f; font-weight: 600; }
   .field textarea { resize: vertical; }
   .btn-submit { width: 100%; padding: 15px; font-size: 16px; }
 

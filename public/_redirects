@@ -1,0 +1,16 @@
+# 301-Weiterleitungen von alter WordPress-Site zur neuen Astro-Site
+
+/stellenangebote/                   /berufsgruppen/                 301
+/pflegefachpersonen/                /berufsgruppen/                 301
+/intensivpflege-schweiz/            /berufsgruppen/                 301
+/ota-operationstechnik-schweiz/     /berufsgruppen/                 301
+/anerkennung-voraussetzungen/       /srk-anerkennung/               301
+/srk-anerkennung-ablauf-tipps/      /srk-anerkennung/               301
+/srk-intensivpflege-anerkennung/    /srk-anerkennung/               301
+/arbeiten-in-der-schweiz/           /arbeiten-und-leben/            301
+/leben-in-der-schweiz/              /arbeiten-und-leben/            301
+/wohnen-und-umzug-schweiz/          /arbeiten-und-leben/            301
+/jetzt-bewerben/                    /kontakt/                       301
+/kontakt/                           /kontakt/                       200
+/faq/                               /                               301
+/downloads/                         /srk-anerkennung/               301
